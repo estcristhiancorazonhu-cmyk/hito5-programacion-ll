@@ -1,0 +1,716 @@
+ALGORITMO 01: CÁLCULO DE GANANCIAS
+
+1. ENTRADAS
+
+- Nombre del producto.
+- Cantidad de productos.
+- Costo por unidad.
+- Precio de venta por unidad.
+
+2. SALIDAS
+
+- Inversión total.
+- Ingreso total.
+- Ganancia.
+- Porcentaje de rentabilidad.
+
+3. PROCESO
+
+4. Pedir el nombre del producto.
+
+5. Pedir la cantidad de productos.
+
+6. Pedir el costo por unidad.
+
+7. Pedir el precio de venta por unidad.
+
+8. Calcular la inversión: cantidad × costo.
+
+9. Calcular el ingreso: cantidad × precio de venta.
+
+10. Calcular la ganancia: ingreso - inversión.
+
+11. Calcular la rentabilidad: (ganancia / inversión) × 100.
+
+12. Mostrar todos los resultados.
+
+13. PRUEBA
+    Producto: Poleras
+    Cantidad: 20
+    Costo por unidad: Bs 25
+    Precio de venta: Bs 40
+
+Resultados esperados:
+
+- Inversión: Bs 500
+- Ingreso: Bs 800
+- Ganancia: Bs 300
+- Rentabilidad: 60%
+
+ALGORITMO 02: CLASIFICACIÓN DE PRODUCTOS
+
+1. ENTRADAS
+
+- Nombre del producto.
+- Costo del producto.
+- Precio de venta.
+
+2. SALIDAS
+
+- Ganancia por unidad.
+- Porcentaje de rentabilidad.
+- Clasificación del producto.
+
+3. PROCESO
+
+4. Pedir el nombre del producto.
+
+5. Pedir el costo del producto.
+
+6. Pedir el precio de venta.
+
+7. Calcular la ganancia: precio de venta - costo.
+
+8. Calcular la rentabilidad: (ganancia / costo) × 100.
+
+9. Si la ganancia es menor que 0, clasificar como "Pérdida".
+
+10. Si la rentabilidad es menor que 15%, clasificar como "Rentabilidad baja".
+
+11. Si la rentabilidad es menor que 30%, clasificar como "Rentabilidad media".
+
+12. En caso contrario, clasificar como "Rentabilidad alta".
+
+13. Mostrar los resultados.
+
+14. PRUEBA
+    Producto: Poleras
+    Costo: Bs 60
+    Precio de venta: Bs 90
+
+Resultados esperados:
+
+- Ganancia: Bs 30
+- Rentabilidad: 50%
+- Clasificación: Rentabilidad alta
+
+ALGORITMO 03: REGISTRO DIARIO DE VENTAS
+
+1. ENTRADAS
+
+- Importes de las ventas.
+- El número cero indica que terminó el registro.
+- No se permiten importes negativos.
+
+2. SALIDAS
+
+- Cantidad de ventas.
+- Total vendido.
+- Promedio de ventas.
+- Mayor venta.
+- Menor venta.
+
+3. PROCESO
+
+4. Inicializar el contador de ventas en cero.
+
+5. Inicializar el acumulador del total en cero.
+
+6. Solicitar el importe de una venta.
+
+7. Mientras el importe sea diferente de cero:
+   a) Si el importe es negativo, mostrar un mensaje de error.
+   b) Si el importe es positivo, aumentar el contador.
+   c) Sumar el importe al total.
+   d) Si es la primera venta, asignarla como mayor y menor.
+   e) Si es mayor que la venta máxima, actualizar la mayor.
+   f) Si es menor que la venta mínima, actualizar la menor.
+   g) Solicitar otro importe.
+
+8. Si existen ventas, calcular el promedio dividiendo el total entre la cantidad.
+
+9. Si no existen ventas, mostrar que no hay registros.
+
+10. Mostrar los resultados.
+
+11. PRUEBAS
+
+PRUEBA 1:
+Datos: 50, 120, 80, 200, 0.
+
+Resultado esperado:
+Cantidad: 4 ventas.
+Total: Bs 450.
+Promedio: Bs 112,50.
+Mayor venta: Bs 200.
+Menor venta: Bs 50.
+
+PRUEBA 2:
+Datos: 0.
+
+Resultado esperado:
+No existen ventas registradas.
+
+RESULTADOS ESPERADOS EN C#:
+Cantidad: 4.
+Total: Bs 450.
+Promedio: Bs 112,50.
+Mayor: Bs 200.
+Menor: Bs 50.
+
+RESULTADOS ESPERADOS EN PYTHON:
+Cantidad: 4.
+Total: Bs 450.
+Promedio: Bs 112,50.
+Mayor: Bs 200.
+Menor: Bs 50.
+
+ALGORITMO 04: ANÁLISIS DE VENTAS SEMANALES
+
+1. ENTRADAS
+
+- Ventas de lunes a domingo:
+  150, 200, 180, 250, 320, 450 y 300.
+
+2. SALIDAS
+
+- Total semanal.
+- Promedio diario.
+- Día de mayor venta.
+- Día de menor venta.
+- Días superiores al promedio.
+
+3. PROCESO
+
+4. Crear una lista con los nombres de los siete días.
+
+5. Crear un arreglo o lista con las ventas.
+
+6. Inicializar el total en cero.
+
+7. Recorrer las siete ventas y acumular el total.
+
+8. Calcular el promedio dividiendo el total entre siete.
+
+9. Inicializar la mayor y menor venta con el primer elemento.
+
+10. Recorrer las ventas para encontrar la mayor y menor.
+
+11. Guardar los días correspondientes a esos valores.
+
+12. Recorrer nuevamente las ventas.
+
+13. Identificar los días cuya venta sea mayor al promedio.
+
+14. Mostrar todos los resultados.
+
+15. PRUEBAS
+
+PRUEBA 1:
+Ventas: 150, 200, 180, 250, 320, 450 y 300.
+
+Resultado esperado:
+Total semanal: Bs 1850.
+Promedio: Bs 264,29.
+Mayor venta: sábado, Bs 450.
+Menor venta: lunes, Bs 150.
+Días superiores al promedio:
+viernes, sábado y domingo.
+
+PRUEBA 2:
+Verificar el almacenamiento de los siete días.
+
+Resultado esperado:
+Cantidad de días: 7.
+Cantidad de ventas registradas: 7.
+
+RESULTADOS ESPERADOS EN C#:
+Total: Bs 1850.
+Promedio: Bs 264,29.
+Mayor: sábado.
+Menor: lunes.
+Días superiores: viernes, sábado y domingo.
+
+RESULTADOS ESPERADOS EN PYTHON:
+Total: Bs 1850.
+Promedio: Bs 264,29.
+Mayor: sábado.
+Menor: lunes.
+Días superiores: viernes, sábado y domingo.
+
+ALGORITMO 05: BÚSQUEDA DE PRODUCTOS
+
+1. ENTRADAS
+
+- Código del producto.
+- Códigos, nombres, precios y stock almacenados.
+
+2. SALIDAS
+
+- Posición del producto.
+- Nombre.
+- Precio.
+- Stock.
+- Valor potencial de venta del stock.
+
+3. PROCESO
+
+4. Crear cuatro arreglos paralelos en C# y cuatro listas en Python.
+
+5. Registrar los siguientes productos:
+   P001: Poleras, precio 40, stock 20.
+   P002: Pantalones, precio 90, stock 10.
+   P003: Medias, precio 10, stock 30.
+   P004: Chamarras, precio 150, stock 5.
+   P005: Gorras, precio 25, stock 15.
+
+6. Solicitar el código que se desea buscar.
+
+7. Inicializar la posición en -1.
+
+8. Recorrer los códigos desde la primera posición.
+
+9. Comparar cada código con el código solicitado.
+
+10. Si coincide, guardar su posición y terminar la búsqueda.
+
+11. Si la posición continúa en -1, mostrar que no existe.
+
+12. Si existe, mostrar los datos del producto.
+
+13. Calcular el valor potencial multiplicando precio por stock.
+
+14. PRUEBAS
+
+PRUEBA 1:
+Código: P003.
+
+Resultado esperado:
+Producto: Medias.
+Precio: Bs 10.
+Stock: 30.
+Valor potencial: Bs 300.
+Posición: 2, contando desde cero.
+
+PRUEBA 2:
+Código: P009.
+
+Resultado esperado:
+Producto no encontrado.
+Posición: -1.
+
+RESULTADOS ESPERADOS EN C#:
+P003 encontrado.
+Medias, Bs 10, stock 30.
+Valor potencial: Bs 300.
+P009 no encontrado.
+
+RESULTADOS ESPERADOS EN PYTHON:
+P003 encontrado.
+Medias, Bs 10, stock 30.
+Valor potencial: Bs 300.
+P009 no encontrado.
+
+ALGORITMO 06: ORDENAMIENTO DE PRODUCTOS
+
+1. ENTRADAS
+
+- Códigos de los productos.
+- Nombres de los productos.
+- Precios.
+- Stock.
+
+2. SALIDAS
+
+- Lista de productos ordenada de menor a mayor precio.
+
+3. PROCESO
+
+4. Cargar los productos de la actividad 5.
+
+5. Utilizar el método de ordenamiento burbuja.
+
+6. Recorrer los elementos con ciclos anidados.
+
+7. Comparar el precio actual con el siguiente precio.
+
+8. Si el precio actual es mayor, intercambiar los dos precios.
+
+9. Intercambiar también los códigos, nombres y stock correspondientes.
+
+10. Repetir las comparaciones hasta ordenar todos los productos.
+
+11. Mostrar los productos ordenados.
+
+12. PRUEBAS
+
+PRUEBA 1:
+Ordenar los cinco productos por precio.
+
+Resultado esperado:
+
+1. P003 - Medias - Bs 10.
+2. P005 - Gorras - Bs 25.
+3. P001 - Poleras - Bs 40.
+4. P002 - Pantalones - Bs 90.
+5. P004 - Chamarras - Bs 150.
+
+PRUEBA 2:
+Comprobar que los datos de cada producto permanezcan unidos.
+
+Resultado esperado:
+P003 conserva Medias y stock 30.
+P005 conserva Gorras y stock 15.
+P001 conserva Poleras y stock 20.
+P002 conserva Pantalones y stock 10.
+P004 conserva Chamarras y stock 5.
+
+RESULTADOS ESPERADOS EN C#:
+Los productos aparecen ordenados:
+P003, P005, P001, P002, P004.
+
+RESULTADOS ESPERADOS EN PYTHON:
+Los productos aparecen ordenados:
+P003, P005, P001, P002, P004.
+
+ALGORITMO 07: MATRIZ DE VENTAS
+
+1. ENTRADAS
+
+- Cantidades vendidas de cuatro productos.
+- Cinco días de ventas: lunes, martes, miércoles, jueves y viernes.
+
+2. SALIDAS
+
+- Total por producto.
+- Total por día.
+- Producto más vendido.
+- Día de mayor venta.
+- Total general.
+
+3. PROCESO
+
+4. Crear una matriz de cuatro filas y cinco columnas.
+
+5. Registrar las cantidades:
+   Poleras: 5, 3, 8, 4, 6.
+   Pantalones: 2, 4, 1, 3, 5.
+   Medias: 10, 8, 12, 9, 15.
+   Gorras: 3, 2, 5, 4, 6.
+
+6. Inicializar el total general en cero.
+
+7. Recorrer las filas y sumar las cantidades de cada producto.
+
+8. Identificar el producto con mayor cantidad vendida.
+
+9. Recorrer las columnas y sumar las cantidades de cada día.
+
+10. Identificar el día con mayor cantidad vendida.
+
+11. Sumar todos los totales para obtener el total general.
+
+12. Mostrar los resultados.
+
+13. PRUEBAS
+
+PRUEBA 1:
+Utilizar la matriz registrada.
+
+Resultado esperado:
+Poleras: 26 unidades.
+Pantalones: 15 unidades.
+Medias: 54 unidades.
+Gorras: 20 unidades.
+Lunes: 20 unidades.
+Martes: 17 unidades.
+Miércoles: 26 unidades.
+Jueves: 20 unidades.
+Viernes: 32 unidades.
+Producto más vendido: Medias.
+Día de mayor venta: viernes.
+Total general: 115 unidades.
+
+PRUEBA 2:
+Verificar las dimensiones de la matriz.
+
+Resultado esperado:
+4 filas.
+5 columnas.
+20 datos almacenados.
+
+RESULTADOS ESPERADOS EN C#:
+Totales por producto: 26, 15, 54 y 20.
+Totales por día: 20, 17, 26, 20 y 32.
+Producto más vendido: Medias.
+Día de mayor venta: viernes.
+Total general: 115.
+
+RESULTADOS ESPERADOS EN PYTHON:
+Totales por producto: 26, 15, 54 y 20.
+Totales por día: 20, 17, 26, 20 y 32.
+Producto más vendido: Medias.
+Día de mayor venta: viernes.
+Total general: 115.
+
+ALGORITMO 08: SIMULADOR DE DESCUENTOS
+
+1. ENTRADAS
+
+- Nombre de los productos.
+- Costo unitario.
+- Precio de venta.
+- Descuentos de 5%, 10%, 20%, 30% y 40%.
+
+2. SALIDAS
+
+- Precio con descuento.
+- Ganancia por unidad.
+- Descuento máximo sin pérdida.
+- Productos que generan pérdidas.
+
+3. PROCESO
+
+4. Registrar los cinco productos con sus costos y precios.
+
+5. Crear una función para calcular el precio con descuento:
+   Precio final = precio × (1 - descuento / 100).
+
+6. Crear una función para calcular la ganancia:
+   Ganancia = precio final - costo.
+
+7. Crear una función para calcular el descuento máximo:
+   ((precio - costo) / precio) × 100.
+
+8. Recorrer los cinco porcentajes de descuento.
+
+9. Calcular la ganancia de cada producto para cada descuento.
+
+10. Guardar los resultados en una matriz.
+
+11. Identificar las ganancias negativas.
+
+12. Mostrar la matriz y los productos con pérdidas.
+
+13. PRUEBAS
+
+PRUEBA 1:
+Producto: Poleras.
+Costo: Bs 25.
+Precio: Bs 40.
+Descuento: 40%.
+
+Resultado esperado:
+Precio final: Bs 24.
+Ganancia: -Bs 1.
+Clasificación: Pérdida.
+
+PRUEBA 2:
+Producto: Medias.
+Costo: Bs 5.
+Precio: Bs 10.
+Descuento: 20%.
+
+Resultado esperado:
+Precio final: Bs 8.
+Ganancia: Bs 3.
+Clasificación: Ganancia positiva.
+
+RESULTADOS ESPERADOS EN C#:
+
+Ganancias unitarias por descuento:
+
+Producto       5%     10%     20%     30%     40%
+Poleras        13      11       7       3      -1
+Pantalones   25,5      21      12       3      -6
+Medias        4,5       4       3       2       1
+Chamarras    42,5      35      20       5     -10
+Gorras       8,75     7,5       5     2,5       0
+
+Pérdidas:
+Poleras con 40%.
+Pantalones con 40%.
+Chamarras con 40%.
+
+RESULTADOS ESPERADOS EN PYTHON:
+La matriz debe mostrar los mismos valores que C#.
+Las pérdidas aparecen en:
+Poleras, Pantalones y Chamarras con 40%.
+
+ALGORITMO 09: GESTIÓN DE INVENTARIO EN MEMORIA
+
+1. ENTRADAS
+
+- Código del producto.
+- Nombre.
+- Stock.
+- Costo unitario.
+- Precio de venta.
+- Opción del menú.
+
+2. SALIDAS
+
+- Productos registrados.
+- Lista de productos.
+- Resultado de búsquedas.
+- Productos modificados o eliminados.
+- Productos con stock bajo.
+- Valor total del inventario.
+
+3. PROCESO
+
+4. Crear listas para almacenar los productos.
+
+5. Mostrar un menú repetitivo:
+   
+   1. Registrar producto.
+   2. Listar productos.
+   3. Buscar producto.
+   4. Modificar producto.
+   5. Eliminar producto.
+   6. Mostrar productos con stock bajo.
+   7. Mostrar valor del inventario.
+   8. Salir.
+
+6. Solicitar una opción del menú.
+
+7. Ejecutar la operación seleccionada.
+
+8. Para registrar, comprobar que el código no exista.
+
+9. Validar que el stock, costo y precio no sean negativos.
+
+10. Para listar, mostrar todos los productos.
+
+11. Para buscar, localizar el producto por código.
+
+12. Para modificar o eliminar, comprobar que el producto exista.
+
+13. Para stock bajo, mostrar productos con menos de cinco unidades.
+
+14. Para calcular el valor del inventario, multiplicar el stock por el costo unitario de cada producto y sumar los resultados.
+
+15. Repetir el menú hasta seleccionar la opción 8.
+
+16. PRUEBAS
+
+PRUEBA 1:
+Registrar:
+Código: P001.
+Nombre: Poleras.
+Stock: 4.
+Costo: Bs 25.
+Precio: Bs 40.
+
+Resultado esperado:
+Producto registrado correctamente.
+Stock bajo: Sí.
+Valor del inventario: Bs 100.
+
+PRUEBA 2:
+Intentar registrar nuevamente el código P001.
+
+Resultado esperado:
+No se permite registrar el producto porque el código ya existe.
+
+RESULTADOS ESPERADOS EN C#:
+Producto P001 registrado.
+Stock: 4.
+Valor del inventario: Bs 100.
+Código duplicado rechazado.
+
+RESULTADOS ESPERADOS EN PYTHON:
+Producto P001 registrado.
+Stock: 4.
+Valor del inventario: Bs 100.
+Código duplicado rechazado.
+
+ALGORITMO 10: OPTIMIZACIÓN DE UN PRESUPUESTO COMERCIAL
+
+1. ENTRADAS
+
+- Presupuesto disponible.
+- Costo de polera: Bs 25.
+- Precio de venta de polera: Bs 40.
+- Costo de medias: Bs 5.
+- Precio de venta de medias: Bs 10.
+- Cantidad mínima de dos poleras y cinco medias.
+
+2. SALIDAS
+
+- Cantidad de poleras.
+- Cantidad de medias.
+- Inversión total.
+- Saldo disponible.
+- Ganancia potencial.
+
+3. PROCESO
+
+4. Solicitar el presupuesto disponible.
+
+5. Definir los costos y precios de venta.
+
+6. Establecer la cantidad mínima de dos poleras y cinco medias.
+
+7. Inicializar la mejor ganancia en cero.
+
+8. Generar combinaciones de cantidades enteras de poleras y medias.
+
+9. Calcular la inversión:
+   (poleras × 25) + (medias × 5).
+
+10. Descartar las combinaciones que superen el presupuesto.
+
+11. Descartar las combinaciones que no cumplan las cantidades mínimas.
+
+12. Calcular la ganancia:
+    (poleras × 15) + (medias × 5).
+
+13. Comparar la ganancia con la mejor ganancia encontrada.
+
+14. Si es mayor, guardar las cantidades y los resultados.
+
+15. Al terminar, mostrar la combinación con mayor ganancia.
+
+16. Si ninguna combinación cumple las condiciones, mostrar presupuesto insuficiente.
+
+17. PRUEBAS
+
+PRUEBA 1:
+Presupuesto: Bs 300.
+
+Resultado esperado:
+Poleras: 2.
+Medias: 50.
+Inversión: Bs 300.
+Saldo: Bs 0.
+Ganancia potencial: Bs 280.
+
+PRUEBA 2:
+Presupuesto: Bs 20.
+
+Resultado esperado:
+Presupuesto insuficiente.
+No se pueden comprar las cantidades mínimas.
+
+RESULTADOS ESPERADOS EN C#:
+Presupuesto: Bs 300.
+Poleras: 2.
+Medias: 50.
+Inversión: Bs 300.
+Saldo: Bs 0.
+Ganancia: Bs 280.
+
+Con Bs 20:
+Presupuesto insuficiente.
+
+RESULTADOS ESPERADOS EN PYTHON:
+Presupuesto: Bs 300.
+Poleras: 2.
+Medias: 50.
+Inversión: Bs 300.
+Saldo: Bs 0.
+Ganancia: Bs 280.
+
+Con Bs 20:
+Presupuesto insuficiente.
