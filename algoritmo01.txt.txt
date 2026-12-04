@@ -1,0 +1,48 @@
+ALGORITMO 01: CÁLCULO DE GANANCIAS
+
+1. ENTRADAS
+
+- Nombre del producto.
+- Cantidad de productos.
+- Costo por unidad.
+- Precio de venta por unidad.
+
+2. SALIDAS
+
+- Inversión total.
+- Ingreso total.
+- Ganancia.
+- Porcentaje de rentabilidad.
+
+3. PROCESO
+
+4. Pedir el nombre del producto.
+
+5. Pedir la cantidad de productos.
+
+6. Pedir el costo por unidad.
+
+7. Pedir el precio de venta por unidad.
+
+8. Calcular la inversión: cantidad × costo.
+
+9. Calcular el ingreso: cantidad × precio de venta.
+
+10. Calcular la ganancia: ingreso - inversión.
+
+11. Calcular la rentabilidad: (ganancia / inversión) × 100.
+
+12. Mostrar todos los resultados.
+
+13. PRUEBA
+    Producto: Poleras
+    Cantidad: 20
+    Costo por unidad: Bs 25
+    Precio de venta: Bs 40
+
+Resultados esperados:
+
+- Inversión: Bs 500
+- Ingreso: Bs 800
+- Ganancia: Bs 300
+- Rentabilidad: 60%
